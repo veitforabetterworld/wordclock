@@ -1,0 +1,19 @@
+# pcb-fab-tools (python tools/kicad/pft.py stl): Gehäuseteile als STL nach build/stl/
+# Die Platine (LED-Panel) liegt im Submodul hardware/ws2812b-snap-panel und hat dort ihre eigene platinen.toml.
+ausgabe = "build"
+stl_optionen = ["--backend=manifold"]
+
+[[stl]]
+name = "front"
+scad = "gehaeuse/wordclock.scad"
+parameter = { part = "front" }
+
+[[stl]]
+name = "front_klar"
+scad = "gehaeuse/wordclock.scad"
+parameter = { part = "front_klar" }
+
+[[stl]]
+name = "deckel"
+scad = "gehaeuse/wordclock.scad"
+parameter = { part = "deckel" }
